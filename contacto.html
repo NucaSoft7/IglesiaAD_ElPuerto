@@ -1,0 +1,91 @@
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="content-block intro-block">
+        <h3>Estamos Aquí Para Servirte</h3>
+        <p>Nos encantaría escucharte. Si tienes preguntas, necesitas oración o deseas más información sobre la Iglesia
+            Asambleas de Dios Central "El Puerto", no dudes en contactarnos. Usa el formulario a continuación o nuestra
+            información de contacto directa.</p>
+    </div>
+    <div class="content-block contact-form-container">
+        <h3>Envíanos un Mensaje</h3>
+        <form id="formulario-contacto" class="contact-form" data-ministerio="general" novalidate>
+            <label for="name">Nombre completo: *</label>
+            <input type="text" id="name" name="name" placeholder="Tu nombre completo" maxlength="100"
+                autocomplete="name" required>
+
+            <label for="email">Correo electrónico: *</label>
+            <input type="email" id="email" name="email" placeholder="tu.correo@ejemplo.com" maxlength="150"
+                autocomplete="email" required>
+
+            <label for="phone">Teléfono / WhatsApp (opcional):</label>
+            <input type="tel" id="phone" name="phone" placeholder="Ej: 809-000-0000" maxlength="30" autocomplete="tel">
+
+            <label for="area">Ministerio o área:</label>
+            <select id="area" name="ministerio">
+                <option value="general">Información general</option>
+                <option value="escuela-biblica">Escuela Bíblica</option>
+                <option value="misiones">Misiones</option>
+                <option value="evangelismo">Evangelismo</option>
+                <option value="desead">DESEAD</option>
+                <option value="multimedia">Multimedia</option>
+                <option value="femenil">Ministerio Femenil</option>
+                <option value="juventud">Juventud</option>
+                <option value="varones">Varones</option>
+                <option value="misioneritas">Misioneritas</option>
+                <option value="exploradores">Exploradores del Rey</option>
+                <option value="danza">Danza</option>
+                <option value="adoracion">Adoración</option>
+                <option value="musica">Música</option>
+                <option value="asientos">Asignación de asientos</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <label for="subject">Asunto:</label>
+            <input type="text" id="subject" name="subject" placeholder="Asunto del mensaje" maxlength="150">
+
+            <label for="message">Mensaje: *</label>
+            <textarea id="message" name="message" rows="7" placeholder="Escribe tu mensaje aquí..." maxlength="2000"
+                required></textarea>
+
+            <!-- Los campos siguientes los completa main.js según el botón desde donde llegó la persona -->
+            <input type="hidden" name="origen" value="">
+            <input type="hidden" name="boton" value="">
+            <!-- Trampa anti-spam: los humanos no lo ven -->
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <label class="consent" for="c-consent"><input type="checkbox" id="c-consent" name="consentimiento"
+                    value="aceptado" required>
+                <span>Acepto los <a href="#terminos" target="_blank">Términos y Condiciones</a> y autorizo el
+                    tratamiento de mis datos según el <a href="#aviso-privacidad" target="_blank">Aviso de
+                        Privacidad</a>. Si soy menor de 18 años, cuento con el permiso de mi madre, padre o
+                    tutor.</span></label>
+
+            <button type="submit" class="btn primary-btn"><i class="fas fa-paper-plane"></i> Enviar Mensaje</button>
+        </form>
+    </div>
+
+    <div class="contact-info-map-grid">
+        <div class="content-block contact-info-block">
+            <h3>Información de Contacto</h3>
+            <p><i class="fas fa-map-marker-alt"></i> <strong>Dirección:</strong><a
+                    href="https://maps.app.goo.gl/jQkadczQ1KKyhh5d7"> Iglesia Asambleas de Dios Central "El Puerto"</a>
+            </p>
+            <p><i class="fas fa-phone-alt"></i> <strong>Teléfono:</strong> 8095062524</p>
+            <p><i class="fas fa-envelope"></i> <strong>Correo Electrónico:</strong> <a
+                    href="mailto:minesca7@gmail.com">minesca7@gmail.com</a></p>
+            <p><i class="fab fa-whatsapp"></i> <strong>WhatsApp:</strong> <a
+                    href="https://wa.me/8095062524?text=Hola.%20Necesito%20m%C3%A1s%20info.">8095062524</a></p>
+            <p><i class="fas fa-clock"></i> <strong>Horario de Oficina:</strong> Lunes a Viernes, 9:00 AM - 5:00 PM</p>
+        </div>
+
+        <div class="content-block map-placeholder">
+            <h3>Nuestra Ubicación</h3>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d891.4424090432038!2d-69.4585600343381!3d18.76241827772051!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8eaf6d488be5275d%3A0xad18028d379d5904!2sIglesia%20Asamblea%20de%20Dios%20El%20Puerto!5e0!3m2!1ses-419!2sdo!4v1757112330378!5m2!1ses-419!2sdo"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>

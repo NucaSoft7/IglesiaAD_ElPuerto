@@ -1,0 +1,77 @@
+<section id="mapa-asientos">
+    <h2>Reserva tu Asiento</h2>
+
+    <div class="content-block intro-block">
+        <h3>Elige tu servicio y tu lugar</h3>
+        <p>Selecciona el culto, toca los asientos que deseas (hasta 6 por reserva) y confirma con tus datos. El mapa se
+            actualiza en tiempo real: los asientos en rojo ya fueron reservados.</p>
+    </div>
+
+    <div class="content-block">
+        <h3>1. Servicio y asientos</h3>
+        <label for="res-servicio" class="res-label">Servicio:</label>
+        <select id="res-servicio" class="res-select" aria-describedby="res-info">
+            <option value="">Cargando servicios…</option>
+        </select>
+        <p id="res-info" class="res-info" role="status" aria-live="polite"></p>
+
+        <div class="seat-legend" aria-hidden="true">
+            <span><i class="seat-sample"></i> Disponible</span>
+            <span><i class="seat-sample selected"></i> Tu selección</span>
+            <span><i class="seat-sample occupied"></i> Ocupado</span>
+        </div>
+
+        <div class="auditorium-container res-map">
+            <div class="stage-bar">ALTAR / PLATAFORMA</div>
+            <div id="seat-count">
+                <p class="text-center">Ocupados: <span id="occupiedCount">0</span> · Disponibles:
+                    <span id="availableCount">0</span>
+                </p>
+                <div id="auditorium" role="group" aria-label="Mapa de asientos"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content-block">
+        <h3>2. Tus datos</h3>
+        <p id="res-seleccion" class="res-seleccion">Aún no has elegido asientos.</p>
+        <form id="formulario-reserva" class="contact-form" data-custom novalidate>
+            <label for="res-nombre">Nombre completo: *</label>
+            <input type="text" id="res-nombre" name="nombre" maxlength="100" autocomplete="name" required>
+
+            <label for="res-telefono">Teléfono / WhatsApp: *</label>
+            <input type="tel" id="res-telefono" name="telefono" maxlength="30" autocomplete="tel"
+                placeholder="Ej: 809-000-0000" required>
+
+            <label for="res-email">Correo (opcional, para recibir la confirmación):</label>
+            <input type="email" id="res-email" name="email" maxlength="150" autocomplete="email">
+
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <label class="consent" for="res-consent"><input type="checkbox" id="res-consent" name="consentimiento"
+                    value="aceptado" required>
+                <span>Acepto los <a href="#terminos" target="_blank">Términos y Condiciones</a> y autorizo el
+                    tratamiento de mis datos según el <a href="#aviso-privacidad" target="_blank">Aviso de
+                        Privacidad</a>. Si soy menor de 18 años, cuento con el permiso de mi madre, padre o
+                    tutor.</span></label>
+
+            <button type="submit" id="res-confirmar" class="btn primary-btn" disabled>Confirmar reserva</button>
+            <p id="res-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div id="res-resultado" class="res-resultado" hidden></div>
+    </div>
+
+    <div class="content-block">
+        <h3>Consultar una reserva</h3>
+        <p>Escribe el código que recibiste al reservar (selecciona primero el servicio arriba).</p>
+        <form id="formulario-consulta" class="contact-form res-consulta" data-custom novalidate>
+            <label for="res-codigo">Código de reserva:</label>
+            <input type="text" id="res-codigo" maxlength="40" autocomplete="off" required>
+            <button type="submit" class="btn secondary-btn">Consultar</button>
+        </form>
+        <div id="res-consulta-resultado" class="res-resultado" hidden></div>
+        <p class="res-nota">¿Necesitas modificar o cancelar? <a href="#contacto">Contáctanos</a> indicando tu código.
+        </p>
+    </div>
+</section>

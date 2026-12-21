@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "Conferencia Anual de Familias",
+    "fecha": "2025-11-15",
+    "hora": "6:00 PM",
+    "lugar": "Centro de Convenciones",
+    "imagen": "assets/img/news-event-1.png"
+  },
+  {
+    "titulo": "Conferencia Anual de Misiones",
+    "fecha": "2025-11-20",
+    "hora": "7:00 PM",
+    "lugar": "Auditorio Principal",
+    "imagen": "assets/img/news-event-2.png"
+  },
+  {
+    "titulo": "Vigilia Juvenil",
+    "fecha": "2025-11-28",
+    "hora": "8:00 PM",
+    "lugar": "Templo Central",
+    "imagen": "assets/img/news-event-1.png"
+  }
+]

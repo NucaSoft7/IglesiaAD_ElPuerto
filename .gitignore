@@ -26,3 +26,10 @@ yarn-error.log*
 
 # Environment files (local configs)
 /.env.*
+
+# feat
+*apps-script
+*docs
+*Recursos
+/database.rules.json
+/admin.html
