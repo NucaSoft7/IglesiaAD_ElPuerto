@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.firebase/
+# Si usas Git y NO quieres subir la configuración al repositorio, descomenta la siguiente línea
+# (recuerda que firebase-config.example.js sirve de plantilla y que el sitio no arranca sin firebase-config.js):
+# assets/jss/firebase-config.js
