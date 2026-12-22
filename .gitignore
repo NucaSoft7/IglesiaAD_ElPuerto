@@ -30,6 +30,5 @@ yarn-error.log*
 # feat
 *apps-script
 *docs
-*Recursos
 /database.rules.json
 /admin.html
